@@ -82,8 +82,8 @@ const Blog = () => {
                   onClick={() => handlePostClick(post)}
                   className={`flex cursor-pointer p-3 rounded-lg items-center border-l-4 ${
                     selectedPost.id === post.id
-                      ? 'border-green-600 bg-green-50 shadow-inner'
-                      : 'border-transparent hover:border-green-400 hover:bg-green-100 transition'
+                      ? 'border-green-900 bg-[#F4FBE9] shadow-inner'
+                      : 'border-transparent hover:border-green-900 hover:bg-green-100 transition'
                   }`}
                 >
                   <img

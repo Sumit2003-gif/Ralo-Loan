@@ -15,7 +15,7 @@ const ContactCard = ({
 }) => {
   return (
     <motion.div
-      className={`max-w-sm w-full bg-green-50 rounded-lg p-6 sm:p-8 shadow-md border border-green-200 ${className}`}
+      className={`max-w-sm w-full bg-[#F4FBE9] rounded-lg p-6 sm:p-8 shadow-md border border-green-200 ${className}`}
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.4 }}

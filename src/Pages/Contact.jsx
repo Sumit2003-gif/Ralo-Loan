@@ -57,7 +57,7 @@ const Contact = () => {
       <AboutHero
         breadcrumb={[
           { label: 'Home', isActive: true },
-          { label: 'About' },
+          { label: 'Contact' },
         ]}
         heading={
           <>

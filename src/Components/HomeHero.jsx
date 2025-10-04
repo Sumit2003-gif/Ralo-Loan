@@ -99,6 +99,7 @@ const HomeHero = () => {
           {/* BUY A HOME Button */}
           <motion.button
             type="button"
+            onClick={()=>window.scrollTo({top:0,behavior:'smooth'})}
             className="relative overflow-hidden cursor-pointer bg-black text-white px-6 py-3 flex items-center gap-3 rounded-lg shadow-lg group focus:outline-none focus:ring-4 focus:ring-green-600 focus:ring-opacity-50 transition-transform"
             whileHover={{ scale: 1.05, boxShadow: '0 8px 20px rgba(0,0,0,0.3)' }}
             transition={{ type: 'spring', stiffness: 300 }}

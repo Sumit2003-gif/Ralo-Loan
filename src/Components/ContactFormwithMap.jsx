@@ -73,7 +73,7 @@ const ContactFormWithMap = () => {
                   placeholder={label}
                   value={formData[name]}
                   onChange={handleChange}
-                  className="w-full rounded-md border border-green-200 bg-green-50 px-4 py-2 placeholder-green-300 text-gray-900 focus:border-green-500 focus:ring-2 focus:ring-green-300 focus:outline-none transition"
+                  className="w-full rounded-md border border-green-900 bg-[#F4FBE9] px-4 py-2 placeholder-green-900 text-gray-900 focus:border-green-500 focus:ring-2 focus:ring-green-300 focus:outline-none transition"
                   required={name === "email" || name === "name"}
                 />
               </div>
@@ -93,7 +93,7 @@ const ContactFormWithMap = () => {
                 placeholder="Message"
                 value={formData.message}
                 onChange={handleChange}
-                className="w-full rounded-md border border-green-200 bg-green-50 px-4 py-2 placeholder-green-300 text-gray-900 focus:border-green-500 focus:ring-2 focus:ring-green-300 focus:outline-none transition resize-none"
+                className="w-full rounded-md border border-green-900 bg-[#F4FBE9] px-4 py-2 placeholder-green-900 text-gray-900 focus:border-green-500 focus:ring-2 focus:ring-green-300 focus:outline-none transition resize-none"
                 required
               />
             </div>

@@ -68,7 +68,7 @@ const BuyHome = () => {
           <motion.button
             whileHover={{ scale: 1.05 }}
             transition={{ type: "spring", stiffness: 300 }}
-            className="bg-green-700 hover:bg-green-900 text-white px-6 py-3 rounded-lg font-semibold shadow-lg transition-all duration-300"
+            className="bg-green-700 cursor-pointer hover:bg-green-900 text-white px-6 py-3 rounded-lg font-semibold shadow-lg transition-all duration-300"
             aria-label="Apply Now"
             onClick={handleApplyClick}  // Show the form on button click
           >
@@ -130,7 +130,7 @@ const BuyHome = () => {
           <div className="bg-white rounded-lg p-6 max-w-lg w-full relative">
             {/* Close Button */}
             <button
-              className="absolute top-2 right-2 text-gray-500 hover:text-gray-700"
+              className="absolute top-2 cursor-pointer right-2 text-gray-500 hover:text-gray-700"
               onClick={() => setIsFormVisible(false)}  // Close the form
             >
               <svg

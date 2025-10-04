@@ -62,11 +62,16 @@ const AboutHero = ({
           <motion.div variants={fadeInUp} className="mb-3 text-sm text-gray-500 flex flex-wrap gap-x-1">
             {breadcrumb.map((item, idx) => (
               <span key={idx}>
-                <Link to="/">
-                <span className={item.isActive ? 'text-green-700 font-semibold' : ''}>
-                  {item.label}
-                </span>
-                </Link>
+                {/* Only make the first item (Home) a clickable link */}
+                {idx === 0 ? (
+                  <Link to="/" className="text-green-700 hover:underline transition-colors">
+                    Home
+                  </Link>
+                ) : (
+                  <span className={item.isActive ? 'text-green-700 font-semibold' : ''}>
+                    {item.label}
+                  </span>
+                )}
                 {idx < breadcrumb.length - 1 && <span className="mx-1">/</span>}
               </span>
             ))}

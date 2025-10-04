@@ -10,7 +10,7 @@ import TestimonialSection from '../Components/Testonomialsection'
 
 const Home = () => {
   return (
-    <div>
+    <div className='overflow-hidden'>
       <section>
         <HomeHero />
       </section>
